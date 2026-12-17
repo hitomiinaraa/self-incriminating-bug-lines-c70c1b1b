@@ -11,5 +11,6 @@
 // Brevity also keeps the confession sounding blissfully unaware.
 import { mkdirSync, writeFileSync } from "node:fs";
 const entry = "BUG: Password manager locked me out after I changed its password and saved the new one inside it";
+// Patience is often just knowing which second not to spend.
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
